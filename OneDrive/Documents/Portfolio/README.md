@@ -2,6 +2,16 @@
 
 Live website: https://portfolio-venkata-sai-santhosh.vercel.app
 
+## Screenshots
+
+### Desktop
+
+![Desktop portfolio preview](./docs/desktop-preview.png)
+
+### Mobile
+
+![Mobile portfolio preview](./docs/mobile-preview.png)
+
 ## Development
 
 ```powershell
