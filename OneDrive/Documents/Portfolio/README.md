@@ -1,4 +1,13 @@
-# React + TypeScript + Vite
+# Personal Portfolio
+
+Live website: https://portfolio-venkata-sai-santhosh.vercel.app
+
+## Development
+
+```powershell
+npm install
+npm run dev
+```
 
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
